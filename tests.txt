@@ -1,0 +1,10 @@
+test_baseline_utilization (test_simulation.ModelTests.test_baseline_utilization) ... ok
+test_capacity_monotonic (test_simulation.ModelTests.test_capacity_monotonic) ... ok
+test_flash_arrivals (test_simulation.ModelTests.test_flash_arrivals) ... ok
+test_reproducibility (test_simulation.ModelTests.test_reproducibility) ... ok
+test_trace_peak (test_simulation.ModelTests.test_trace_peak) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.345s
+
+OK
